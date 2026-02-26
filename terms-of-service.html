@@ -99,7 +99,15 @@
 
     <div class="container">
         <h1>Terms of Service</h1>
-        <p class="last-updated">Last updated: February 2024</p>
+        <p class="last-updated">
+          Last updated:
+          <script>
+            const now = new Date();
+            const month = now.toLocaleString('default', { month: 'long' });
+            const year = now.getFullYear();
+            document.write(month + " " + year);
+          </script>
+        </p>
 
         <p>Please read these Terms of Service carefully before using Factify.</p>
 
